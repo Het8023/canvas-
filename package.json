@@ -1,0 +1,25 @@
+{
+    "name": "app",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite --host",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@cyhnkckali/vue3-color-picker": "^2.1.5",
+        "axios": "^1.7.2",
+        "element-plus": "^2.7.7",
+        "pinia": "^2.1.7",
+        "pinia-plugin-persistedstate": "^3.2.1",
+        "sass": "^1.77.8",
+        "vue": "^3.4.15",
+        "vue-router": "^4.2.5"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^5.0.3",
+        "vite": "^5.0.11"
+    }
+}
